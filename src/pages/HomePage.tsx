@@ -224,7 +224,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-transparent to-transparent flex items-end p-4">
                     <div>
                       <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded border border-emerald-200 shadow-xs">
-                        ● Technicians On Call 24/7
+                        ● 24/7 Network Dispatch
                       </span>
                       <div className="text-white font-bold text-sm mt-1.5 drop-shadow-xs">
                         Full City of San Diego &amp; All Local ZIPs
@@ -693,13 +693,36 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             </div>
           )}
 
-          <div className="mt-8 pt-6 border-t border-sky-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="text-xs text-slate-600 font-medium">
-              Not sure which issue you're facing? Call our local helpline for immediate triage.
+          <div className="mt-8 pt-6 border-t border-sky-200/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <div className="text-xs text-slate-600 font-medium">
+                Not sure which issue you're facing? Call our local helpline for immediate triage or follow our{' '}
+                <a
+                  href="/hidden-water-leak-signs-city-heights/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('hidden-water-leak-signs-city-heights');
+                  }}
+                  className="text-blue-700 font-bold hover:underline"
+                >
+                  10-minute water meter check
+                </a>
+                {' '}and{' '}
+                <a
+                  href="/underground-slab-leak-detection/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('underground-slab-leak-detection');
+                  }}
+                  className="text-blue-700 font-bold hover:underline"
+                >
+                  slab leak detection guide
+                </a>.
+              </div>
             </div>
             <a
               href={BUSINESS_INFO.telLink}
-              className="px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white font-bold text-xs rounded-xl flex items-center gap-2 shadow-xs"
+              className="px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white font-bold text-xs rounded-xl flex items-center gap-2 shadow-xs shrink-0"
             >
               <Phone className="w-3.5 h-3.5" />
               <span>Call Dispatch: {BUSINESS_INFO.phoneFormatted}</span>
@@ -849,7 +872,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 City of San Diego Public Utilities Department
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Before any yard trenching starts, contractors perform a static spin test at the municipal curb box to verify whether water is leaking on the City side of the meter or along your private service lateral. Once repaired, you receive an itemized acoustic and pressure test report structured for submission when applying for a City of San Diego High-Water-Bill Leak Adjustment.
+                Before any yard trenching starts, contractors perform a static spin test at the municipal curb box to verify whether water is leaking on the City side of the meter or along your private service lateral. Once repaired, you receive an itemized acoustic and pressure test report structured for submission when applying for a City of San Diego High-Water-Bill Leak Adjustment.{' '}
+                <a
+                  href="/water-leak/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('water-leak');
+                  }}
+                  className="text-blue-700 font-bold hover:underline"
+                >
+                  See water &amp; slab diagnostic steps &rarr;
+                </a>
               </p>
             </div>
 
@@ -862,7 +895,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 San Diego Gas &amp; Electric (SDG&amp;E) Coordination
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                If you smell natural gas outdoors or inside, evacuate immediately and call <strong>SDG&amp;E Emergency Dispatch at 1-800-411-7343</strong> or <strong>911</strong>. When SDG&amp;E locks a meter with a safety Red Tag, our matched CSLB-licensed gas plumbers perform calibrated digital manometer pressure decay tests, repair leaking black-iron joints or shutoff valves, and document line integrity so SDG&amp;E can safely turn service back on.
+                If you smell natural gas outdoors or inside, evacuate immediately and call <strong>SDG&amp;E Emergency Dispatch at 1-800-411-7343</strong> or <strong>911</strong>. When SDG&amp;E locks a meter with a safety Red Tag, our matched CSLB-licensed gas plumbers perform calibrated digital manometer pressure decay tests, repair leaking black-iron joints or shutoff valves, and document line integrity so SDG&amp;E can safely turn service back on.{' '}
+                <a
+                  href="/gas-leak/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('gas-leak');
+                  }}
+                  className="text-amber-800 font-bold hover:underline"
+                >
+                  View gas clearance &amp; safety protocol &rarr;
+                </a>
               </p>
             </div>
           </div>
@@ -946,7 +989,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                     }}
                     className="hover:text-blue-700 transition-colors"
                   >
-                    <strong>City Heights Homeowner’s Guide:</strong> Hidden water &amp; gas warning signs, methods, and local pricing.
+                    <strong>City Heights Homeowner’s Guide:</strong> Hidden water &amp; gas warning signs, acoustic locating &amp; local factors.
                   </a>
                 </li>
                 <li className="flex items-start gap-2">

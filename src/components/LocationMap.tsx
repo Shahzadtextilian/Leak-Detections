@@ -360,9 +360,7 @@ export const LocationMap: React.FC<LocationMapProps> = ({
               </div>
 
               <div className="flex items-center gap-1.5 mt-1.5 text-[11px]">
-                <div className="flex text-amber-500 font-bold">★★★★★</div>
-                <span className="font-bold text-slate-700">4.9</span>
-                <span className="text-slate-400">(127 reviews)</span>
+                <span className="font-semibold text-blue-700">CSLB-Licensed Contractor Network</span>
               </div>
 
               <div className="flex items-center gap-1 mt-1 text-[10px] text-emerald-600 font-semibold">

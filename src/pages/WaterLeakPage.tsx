@@ -30,19 +30,27 @@ export const WaterLeakPage: React.FC<WaterLeakPageProps> = ({ onNavigate }) => {
   const waterFaqs = [
     {
       q: 'What are the main causes of water slab leaks in San Diego?',
-      a: 'Many San Diego residences—from coastal cottages in La Jolla and Point Loma to post-war homes in Clairemont, Mira Mesa, City Heights, and Allied Gardens—feature copper plumbing laid directly beneath concrete slabs. Decades of soil movement, high municipal water pressure, and thermal expansion cause copper pinhole pitting and foundation water leaks.'
+      a: 'Many San Diego residences—from coastal cottages in La Jolla and Point Loma to post-war homes in Clairemont, Mira Mesa, University Heights, City Heights, and Allied Gardens—feature copper plumbing laid directly beneath concrete slabs. Soil movement, high municipal water pressure, and thermal expansion cause copper pinhole pitting and foundation water leaks.'
     },
     {
       q: 'How do technicians pinpoint a water leak without breaking my tile or hardwood?',
-      a: 'Contractors matched through our network deploy advanced acoustic ground microphones that amplify the distinct sound frequency of pressurized water escaping pipes, paired with FLIR thermal imaging cameras that trace temperature differentials across the slab.'
+      a: 'Contractors matched through our network deploy electro-acoustic ground microphones that amplify the distinct sound frequency of pressurized water escaping pipes, paired with FLIR thermal imaging cameras and inert tracer gas to trace temperature differentials and pinpoint leaks within inches.'
+    },
+    {
+      q: 'How can I tell if my leak is under the slab vs. a running toilet or irrigation valve?',
+      a: 'First shut off all indoor faucets and irrigation zones, then check your City of San Diego curb water meter for 10 to 15 minutes. If the flow dial still moves, shut off the house main shutoff valve to separate an exterior yard/irrigation leak from an interior or sub-slab leak, and perform a toilet tank food-coloring test.'
     },
     {
       q: 'What repair options will the matched contractor offer for a slab leak?',
-      a: 'Contractors typically provide three primary solutions depending on pipe condition: 1) Direct spot repair under the slab, 2) Complete pipe reroute through ceilings or baseboards (eliminating future slab risks), or 3) Modern epoxy barrier coating / relining where suitable.'
+      a: 'Depending on pipe age and accessibility, licensed contractors typically present three options: 1) Direct spot repair through a small localized concrete opening, 2) Overhead PEX rerouting through walls or attic spaces to bypass the slab line permanently, or 3) Epoxy pipe lining where structurally appropriate.'
     },
     {
-      q: 'Will homeowner insurance cover water leak detection in San Diego?',
-      a: 'Most standard California homeowner policies cover "tear-out" and consequential water damage remediation, and many cover the professional diagnostic leak locating fee when performed by a licensed professional. Check with your adjuster.'
+      q: 'Can I qualify for a City of San Diego water bill adjustment after a concealed leak?',
+      a: 'The City of San Diego Public Utilities Department accepts Leak Adjustment Requests for concealed non-irrigation pipe leaks within 120 days of the first high bill. Irrigation, pool, and toilet leaks do not qualify, and a licensed plumber’s repair invoice or documented receipt is required.'
+    },
+    {
+      q: 'What affects the cost of water and slab leak detection in San Diego?',
+      a: 'Diagnostic fees depend on whether the line is exposed or buried under concrete, pavers, or landscaping, how many supply zones must be pressure-isolated, and whether tracer gas is needed alongside acoustic and thermal scanning. Your matched contractor provides an upfront scope before testing.'
     }
   ];
 
@@ -154,18 +162,29 @@ export const WaterLeakPage: React.FC<WaterLeakPageProps> = ({ onNavigate }) => {
                 Hidden water leaks waste thousands of gallons per month and inflict catastrophic structural damage before water ever surfaces. The independent contractors in our qualified network specialize in diagnosing residential and commercial plumbing systems across all City of San Diego neighborhoods—from La Jolla, Pacific Beach, and Downtown to Clairemont, Mira Mesa, Rancho Bernardo, and City Heights.
               </p>
               <p className="text-xs text-slate-500 leading-relaxed mb-6 bg-blue-50/60 p-3.5 rounded-xl border border-blue-100">
-                <strong>Need more information?</strong> Consult our comprehensive{' '}
+                <strong>Helpful homeowner guides:</strong> Run a quick{' '}
                 <a
-                  href="/blog/"
+                  href="/hidden-water-leak-signs-city-heights/"
                   onClick={(e) => {
                     e.preventDefault();
-                    onNavigate('blog');
+                    onNavigate('hidden-water-leak-signs-city-heights');
                   }}
-                  className="text-blue-600 font-bold underline hover:text-blue-800"
+                  className="text-blue-700 font-bold underline hover:text-blue-900"
                 >
-                  Slab Leak Diagnostic Guide
-                </a>{' '}
-                or explore our{' '}
+                  10-minute curb meter leak check
+                </a>
+                , read our{' '}
+                <a
+                  href="/underground-slab-leak-detection/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('underground-slab-leak-detection');
+                  }}
+                  className="text-blue-700 font-bold underline hover:text-blue-900"
+                >
+                  Sub-Slab &amp; Underground Leak Detection Deep Dive
+                </a>
+                , or visit{' '}
                 <a
                   href="/gas-leak/"
                   onClick={(e) => {
@@ -176,7 +195,7 @@ export const WaterLeakPage: React.FC<WaterLeakPageProps> = ({ onNavigate }) => {
                 >
                   Emergency Gas Leak Detection Services
                 </a>{' '}
-                if you detect odor or suspect a pipeline hazard.
+                if you smell odor or suspect a gas line hazard.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -270,22 +289,76 @@ export const WaterLeakPage: React.FC<WaterLeakPageProps> = ({ onNavigate }) => {
                 <div className="flex items-start gap-3">
                   <div className="p-1 rounded-md bg-blue-100 text-blue-700 font-bold shrink-0 mt-0.5">01</div>
                   <div>
-                    <strong className="text-slate-900">Electro-Acoustic Ground Microphones:</strong> Amplifies the precise high-frequency hiss of water forced through micro-fissures under concrete up to 6 feet deep.
+                    <strong className="text-slate-900">Zone Isolation &amp; Static Pressure Decay:</strong> Contractors isolate cold domestic, hot water heater, and yard irrigation valves to pinpoint which branch is losing pressure before any scanning starts.
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <div className="p-1 rounded-md bg-blue-100 text-blue-700 font-bold shrink-0 mt-0.5">02</div>
                   <div>
-                    <strong className="text-slate-900">High-Definition Thermal Imaging (FLIR):</strong> Translates infrared radiation into clear thermal maps to identify hot water puddling under flooring without drilling test holes.
+                    <strong className="text-slate-900">Electro-Acoustic Ground Microphones:</strong> Amplifies the precise high-frequency sound of pressurized water escaping micro-fissures under concrete slabs, tile, and compacted soil.
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <div className="p-1 rounded-md bg-blue-100 text-blue-700 font-bold shrink-0 mt-0.5">03</div>
                   <div>
-                    <strong className="text-slate-900">Pressure Decay & Static Testing:</strong> Isolates plumbing branches with test plugs to verify whether the hot, cold, or irrigation system is losing pressure.
+                    <strong className="text-slate-900">High-Definition Thermal Imaging (FLIR):</strong> Maps surface temperature gradients across slabs and behind drywall to trace hot-water paths and moisture plumes without exploratory holes.
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="p-1 rounded-md bg-blue-100 text-blue-700 font-bold shrink-0 mt-0.5">04</div>
+                  <div>
+                    <strong className="text-slate-900">Helium / Nitrogen Tracer Gas Locating:</strong> For deep yard main lines or quiet low-pressure seepage, non-toxic tracer gas rises through soil or concrete directly above the breach for exact marking.
                   </div>
                 </div>
               </div>
+            </div>
+
+            {/* San Diego Repair Options & Utility Documentation */}
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-xs space-y-5">
+              <div>
+                <h2 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+                  From Pinpoint Locating to Targeted Repair &amp; Utility Documentation
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                  San Diego housing eras require tailored solutions—from 1920s–1950s raised-foundation galvanized piping in City Heights, University Heights, North Park, and Mission Hills to post-war copper-in-slab tracts in Clairemont, Kearny Mesa, Sorrento Valley, Mission Valley, Pacific Beach, and National City. Once the leak is marked, matched CSLB C-36 contractors review the cleanest repair route:
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+                  <div className="font-bold text-slate-900 text-sm">1. Targeted Spot Repair</div>
+                  <p className="text-slate-600 leading-relaxed">
+                    Opens a small surgical floor section directly over the marked pinhole to replace the damaged copper segment—best when surrounding piping is still sound.
+                  </p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+                  <div className="font-bold text-slate-900 text-sm">2. Overhead PEX Reroute</div>
+                  <p className="text-slate-600 leading-relaxed">
+                    Bypasses failing under-slab copper by routing flexible Type-A PEX cleanly through walls or attic spaces, preventing future slab leaks along that line.
+                  </p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+                  <div className="font-bold text-slate-900 text-sm">3. PUD Bill Adjustment Support</div>
+                  <p className="text-slate-600 leading-relaxed">
+                    Request an itemized invoice from your licensed plumber—City of San Diego Public Utilities reviews concealed-leak credit claims filed within 120 days of the first high bill.
+                  </p>
+                </div>
+              </div>
+
+              <p className="text-xs text-slate-600">
+                Comparing repair options? Read our{' '}
+                <a
+                  href="/leak-detection-and-repair-guide/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('leak-detection-and-repair-guide');
+                  }}
+                  className="text-blue-700 font-bold underline hover:text-blue-900"
+                >
+                  Complete San Diego Leak Detection &amp; Repair Guide
+                </a>{' '}
+                for full details on spot repairs, PEX bypasses, and property protection.
+              </p>
             </div>
 
             {/* FAQs */}
@@ -367,7 +440,7 @@ export const WaterLeakPage: React.FC<WaterLeakPageProps> = ({ onNavigate }) => {
                   className="block w-full py-2.5 px-4 bg-white hover:bg-slate-50 text-blue-700 border border-blue-200 font-semibold text-center rounded-xl text-xs transition-colors"
                   id="water-sidebar-contact"
                 >
-                  Book Dispatch Online &rarr;
+                  24/7 Dispatch Desk &amp; Pre-Call Checklist &rarr;
                 </a>
               </div>
 
@@ -392,15 +465,28 @@ export const WaterLeakPage: React.FC<WaterLeakPageProps> = ({ onNavigate }) => {
                   </li>
                   <li>
                     <a
-                      href="/blog/"
+                      href="/underground-slab-leak-detection/"
                       onClick={(e) => {
                         e.preventDefault();
-                        onNavigate('blog');
+                        onNavigate('underground-slab-leak-detection');
                       }}
                       className="text-blue-600 hover:underline flex items-center gap-1.5"
                     >
                       <ArrowRight className="w-3 h-3 text-cyan-500" />
-                      Slab Leak Symptoms &amp; Diagnostic Guide
+                      Sub-Slab &amp; Underground Leak Guide
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="/hidden-water-leak-signs-city-heights/"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        onNavigate('hidden-water-leak-signs-city-heights');
+                      }}
+                      className="text-blue-600 hover:underline flex items-center gap-1.5"
+                    >
+                      <ArrowRight className="w-3 h-3 text-sky-500" />
+                      10-Minute Water Meter Leak Check
                     </a>
                   </li>
                   <li>

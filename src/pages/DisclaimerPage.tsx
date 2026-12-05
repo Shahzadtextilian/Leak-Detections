@@ -103,7 +103,7 @@ export const DisclaimerPage: React.FC<DisclaimerPageProps> = ({ onNavigate }) =>
               5. Life-Safety & Gas Emergency Protocols
             </h3>
             <p className="leading-relaxed">
-              If you detect strong sulfur / rotten egg odor, hear high-pressure hissing from gas lines, or suspect a life-threatening natural gas leak, you must <strong>immediately evacuate the premises</strong> and contact your local utility provider (SDG&E at 1-800-411-7343) or call 911. Do not use this website or delay evacuation to submit an online form during an active life-safety emergency.
+              If you detect strong sulfur / rotten egg odor, hear high-pressure hissing from gas lines, or suspect a life-threatening natural gas leak, you must <strong>immediately evacuate the premises</strong> and contact your local utility provider (SDG&E at 1-800-411-7343) or call 911. Do not use this website or delay evacuation for any non-emergency communication during an active life-safety emergency.
             </p>
           </div>
 

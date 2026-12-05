@@ -35,31 +35,34 @@ const routes = [
         "@type": "City",
         "name": "San Diego, CA"
       },
-      "description": "Suspect a leak under your slab or walls in San Diego? Acoustic & thermal imaging pinpoints it without tearing up floors. Free quote: (619) 910-9411.",
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "USD",
-        "price": "0",
-        "description": "Free phone dispatch quote & upfront flat-rate diagnostic estimates",
-        "availability": "https://schema.org/InStock"
-      }
+      "description": "Suspect a leak under your slab or walls in San Diego? Acoustic & thermal imaging pinpoints it without tearing up floors. Free quote: (619) 910-9411."
     },
     bodySnippet: `
       <p style="margin-bottom: 12px;">
         Unexplained spikes on your City of San Diego Public Utilities water bill? Damp drywall, hissing sounds when fixtures are off, or warm spots on your floor? <strong>Leak Detection, San Diego</strong> dispatches from our central hub (3431 43rd St, San Diego, CA 92105) to connect homeowners and property managers across every San Diego neighborhood with CSLB-licensed, insured plumbing contractors equipped with electro-acoustic ground microphones, FLIR thermal imaging cameras, and helium tracer gas kits.
       </p>
       <p style="margin-bottom: 12px;">
-        Residences from La Jolla, Pacific Beach, and Point Loma to Downtown, North Park, City Heights, Clairemont, Mira Mesa, and Rancho Bernardo face slab pinhole leaks, corroded galvanized supply pipes, and underground main breaks. Precision acoustic and thermal locating pinpoints the breach without unnecessary floor demolition.
+        Residences from La Jolla, Pacific Beach, and Point Loma to Downtown, North Park, University Heights, City Heights, Clairemont, Mira Mesa, and Rancho Bernardo face slab pinhole leaks, corroded galvanized supply pipes, and underground main breaks. Precision acoustic and thermal locating pinpoints the breach without unnecessary floor demolition.
       </p>
-      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">Non-Invasive Detection Methods Used Across San Diego</h3>
+      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">How Our Non-Invasive Water &amp; Slab Leak Workflow Operates</h3>
       <ul style="margin: 0 0 16px 20px; line-height: 1.75;">
-        <li><strong>Electro-Acoustic Ground Probes:</strong> Pinpoints pressurized sub-slab copper pinhole leaks within inches without jackhammering.</li>
-        <li><strong>FLIR Infrared Thermal Cameras:</strong> Maps hot-water lines and concealed moisture signatures behind drywall, ceilings, and tile.</li>
-        <li><strong>Static Pressure Decay &amp; Meter Isolation:</strong> Separates hot, cold, and outdoor irrigation supply zones to isolate hidden loss.</li>
-        <li><strong>Helium / Hydrogen Tracer Gas:</strong> Detects ultra-quiet underground yard and pool supply line breaks.</li>
+        <li><strong>1. Curb Meter Isolation:</strong> Confirms active water loss and separates City of San Diego utility supply from private residential or irrigation piping.</li>
+        <li><strong>2. Pressure Decay &amp; Zone Testing:</strong> Isolates hot-water, cold-water, and outdoor supply branches to narrow the faulty run before acoustic scanning.</li>
+        <li><strong>3. Electro-Acoustic &amp; FLIR Thermal Mapping:</strong> Pinpoints pressurized sub-slab copper pinhole leaks and concealed wall moisture plumes without jackhammering.</li>
+        <li><strong>4. Tracer Gas &amp; Pipe Locating:</strong> Uses inert helium/nitrogen gas and electronic transmitters to trace deep yard mains and pool feed lines.</li>
+      </ul>
+      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">San Diego Housing Eras &amp; Repair Pathways</h3>
+      <p style="margin-bottom: 12px;">
+        Mid-century slab homes in Clairemont, Serra Mesa, Allied Gardens, and University Heights often develop hot-water copper pinhole leaks, while older 1920s&ndash;1950s cottages in Uptown, North Park, and City Heights frequently show corrosion along buried galvanized service laterals. Depending on pipe condition, matched contractors outline targeted surgical slab spot repairs, overhead Type-A PEX reroutes through attic framing, or full repipes—along with itemized diagnostic documentation formatted for City of San Diego Public Utilities 120-day concealed leak bill adjustment requests and homeowners insurance claims.
+      </p>
+      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">Frequently Asked Questions</h3>
+      <ul style="margin: 0 0 16px 20px; line-height: 1.75;">
+        <li><strong>How can I confirm a hidden leak before calling?</strong> Shut off all faucets and appliances, then inspect your curb meter dial for 10 minutes. See our <a href="/hidden-water-leak-signs-city-heights/" style="color: #1d4ed8; text-decoration: underline;">10-Minute Water Meter Test Guide</a>.</li>
+        <li><strong>Will my floors have to be torn up just to locate the leak?</strong> No. Electronic acoustic ground sensors and FLIR thermal cameras pinpoint leak locations non-invasively before any targeted access point is opened.</li>
+        <li><strong>What determines detection and repair cost?</strong> Access depth (finished concrete slab vs. crawlspace or wall), pipe material, number of pressurized zones, and whether a single spot repair or PEX bypass is appropriate.</li>
       </ul>
       <p style="margin-bottom: 16px;">
-        Explore our <a href="/underground-slab-leak-detection/" style="color: #1d4ed8; text-decoration: underline;">Underground &amp; Slab Leak Deep Dive</a> or browse all guides in our <a href="/blog/" style="color: #1d4ed8; text-decoration: underline;">San Diego Diagnostic Blog</a>.
+        Read our <a href="/underground-slab-leak-detection/" style="color: #1d4ed8; text-decoration: underline;">Underground &amp; Slab Leak Deep Dive</a>, review surgical repair comparisons in our <a href="/leak-detection-and-repair-guide/" style="color: #1d4ed8; text-decoration: underline;">Repair Guide</a>, or check our <a href="/contact/" style="color: #1d4ed8; text-decoration: underline;">Pre-Call Dispatch Checklist</a>.
       </p>
       <div style="margin-top: 16px;">
         <a href="tel:+16199109411" style="background: #2563eb; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block;">
@@ -87,14 +90,7 @@ const routes = [
         "@type": "City",
         "name": "San Diego, CA"
       },
-      "description": "Smell gas in San Diego? Evacuate and call 911 or SDG&E first, then call our 24/7 dispatch for licensed gas leak testing & clearance: (619) 910-9411.",
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "USD",
-        "price": "0",
-        "description": "24/7 emergency dispatch coordination & upfront inspection quote",
-        "availability": "https://schema.org/InStock"
-      }
+      "description": "Smell gas in San Diego? Evacuate and call 911 or SDG&E first, then call our 24/7 dispatch for licensed gas leak testing & clearance: (619) 910-9411."
     },
     bodySnippet: `
       <p style="margin-bottom: 12px;">
@@ -103,12 +99,22 @@ const routes = [
       <p style="margin-bottom: 12px;">
         Once emergency responders secure the structure, <strong>Leak Detection, San Diego</strong> (central hub: 3431 43rd St, San Diego CA 92105) dispatches CSLB-licensed gas plumbing contractors throughout Downtown, Uptown, Coastal San Diego, Mission Valley, North City, and South Bay for certified pressure testing and permanent repairs.
       </p>
-      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">Gas Testing &amp; Restoration Services</h3>
+      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">How SDG&amp;E Red Tag Clearance &amp; Meter Restoration Works</h3>
       <ul style="margin: 0 0 16px 20px; line-height: 1.75;">
-        <li><strong>Electronic PPM Gas Sniffers:</strong> Pinpoints trace methane and propane vapors behind walls, appliances, and threaded joints.</li>
-        <li><strong>Digital Manometer Pressure Decay Tests:</strong> Certifies gas line pressure integrity for City of San Diego inspections.</li>
-        <li><strong>SDG&amp;E Red-Tag Clearance:</strong> Repairs leaking black iron pipes, appliance flex lines, and seismic shut-off valves so gas service can be restored safely.</li>
+        <li><strong>1. Utility Lockout Safety:</strong> Leave any SDG&amp;E Red Tag seal intact; only the utility or authorized inspection workflow restores meter service.</li>
+        <li><strong>2. Segment Isolation &amp; Pinpointing:</strong> Electronic PPM gas sniffers and acoustic probes locate tiny threaded union, appliance valve, or buried yard-line leaks.</li>
+        <li><strong>3. Code-Compliant Pipe Repair:</strong> Replacement of corroded black iron joints, outdated brass appliance valves, cracked flex lines, or faulty earthquake shutoff valves.</li>
+        <li><strong>4. Calibrated Manometer Pressure Test:</strong> Holds certified air test pressure across house piping and provides contractor verification documentation for City permit inspection (when required) and SDG&amp;E relight.</li>
       </ul>
+      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">Gas Testing &amp; Repair Capabilities</h3>
+      <ul style="margin: 0 0 16px 20px; line-height: 1.75;">
+        <li><strong>Electronic PPM Gas Sniffers:</strong> Detects trace methane and propane vapors behind walls, water heaters, furnaces, ranges, and yard trenches.</li>
+        <li><strong>Digital Manometer Pressure Decay Tests:</strong> Confirms zero-drop gas line integrity per California Plumbing Code requirements.</li>
+        <li><strong>Underground Yard, ADU &amp; BBQ Gas Lines:</strong> Tracer gas and isolation testing for buried gas piping feeding detached ADUs, pool heaters, and fire pits.</li>
+      </ul>
+      <p style="margin-bottom: 16px;">
+        Also dealing with moisture or high water bills? See our <a href="/water-leak/" style="color: #1d4ed8; text-decoration: underline;">Water &amp; Slab Leak Detection</a> page, review our <a href="/leak-detection-city-heights-san-diego/" style="color: #1d4ed8; text-decoration: underline;">Mid-City &amp; City Heights Homeowner Guide</a>, or check our <a href="/contact/" style="color: #1d4ed8; text-decoration: underline;">24/7 Dispatch Checklist</a>.
+      </p>
       <div style="margin-top: 16px;">
         <a href="tel:+16199109411" style="background: #dc2626; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block;">
           📞 24/7 Emergency Gas Dispatch: (619) 910-9411
@@ -127,11 +133,17 @@ const routes = [
       <p style="margin-bottom: 12px;">
         Coordinating from our central dispatch hub at <strong>3431 43rd St, San Diego CA 92105</strong>, Leak Detection, San Diego serves the entire City of San Diego by maintaining a vetted contractor network of California State License Board (CSLB) licensed plumbing and leak detection specialists.
       </p>
+      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">How Our Citywide Contractor Network Works</h3>
+      <ul style="margin: 0 0 16px 20px; line-height: 1.75;">
+        <li><strong>Rigorous Contractor Vetting:</strong> Inquiries are routed to independent plumbing contractors holding active CSLB licensing, commercial general liability coverage, and non-invasive acoustic, FLIR thermal, and electronic gas testing tools.</li>
+        <li><strong>Full San Diego Foundation Experience:</strong> Matched pros know coastal salt-air corrosion in La Jolla and Point Loma, post-war slab copper in Clairemont and Mira Mesa, and century-old cottages in Uptown, North Park, and City Heights.</li>
+        <li><strong>24/7 Emergency Dispatch Coordination:</strong> One phone call at (619) 910-9411 connects you directly with available local specialists nights, weekends, and holidays.</li>
+      </ul>
       <p style="margin-bottom: 12px;">
-        Every specialist in our network carries active general liability coverage, workers' compensation insurance, and non-invasive acoustic, FLIR thermal, and electronic gas sniffing instruments so homeowners from La Jolla and Clairemont to Downtown, North Park, Mira Mesa, and South Bay get accurate diagnostics without destructive exploratory digging.
+        <strong>Transparency Notice:</strong> Leak Detection, San Diego operates as a service referral and dispatch coordinator and does not perform plumbing or gas-line repairs directly. Review full terms on our <a href="/disclaimer/" style="color: #1d4ed8; text-decoration: underline;">Legal Disclaimers &amp; Licensing</a> page.
       </p>
       <p style="margin-bottom: 16px;">
-        Explore our <a href="/water-leak/" style="color: #1d4ed8; text-decoration: underline;">Water Leak Services</a>, <a href="/gas-leak/" style="color: #b45309; text-decoration: underline;">Gas Leak Testing</a>, or <a href="/blog/" style="color: #1d4ed8; text-decoration: underline;">San Diego Leak Detection Blog &amp; Guides</a>.
+        Explore our <a href="/water-leak/" style="color: #1d4ed8; text-decoration: underline;">Water Leak Services</a>, <a href="/gas-leak/" style="color: #b45309; text-decoration: underline;">Gas Leak Testing</a>, <a href="/contact/" style="color: #1d4ed8; text-decoration: underline;">24/7 Dispatch Office</a>, or <a href="/blog/" style="color: #1d4ed8; text-decoration: underline;">San Diego Leak Detection Blog &amp; Guides</a>.
       </p>
     `
   },
@@ -140,17 +152,27 @@ const routes = [
     title: 'Contact Leak Detection, San Diego | 24/7 Dispatch',
     desc: 'Request a leak detection estimate anywhere in San Diego. Call (619) 910-9411 anytime or reach our central dispatch at 3431 43rd St, San Diego, CA.',
     h1: 'Contact &amp; 24/7 Citywide Dispatch — San Diego, CA',
-    h2: 'Direct Emergency Hotline &amp; Central San Diego Dispatch Hub',
+    h2: 'Direct Emergency Hotline, San Diego Coverage &amp; Pre-Call Dispatch Checklist',
     breadcrumbName: 'Contact & Dispatch',
     bodySnippet: `
       <p style="margin-bottom: 12px;">
-        <strong>Central Dispatch Hub:</strong> 3431 43rd St, San Diego, CA 92105<br/>
+        <strong>Central Dispatch Hub:</strong> 3431 43rd St, San Diego, CA 92105 (City Heights, between University Ave &amp; Wightman St)<br/>
         <strong>Service Territory:</strong> Full City of San Diego (ZIPs 92037, 92101&ndash;92131, 92139, 92154, 92173)<br/>
-        <strong>Emergency Phone:</strong> <a href="tel:+16199109411" style="color: #1d4ed8;">(619) 910-9411</a><br/>
+        <strong>Emergency Phone:</strong> <a href="tel:+16199109411" style="color: #1d4ed8; font-weight: 700;">(619) 910-9411</a><br/>
         <strong>Operating Hours:</strong> 24 Hours a Day, 7 Days a Week, 365 Days a Year
       </p>
-      <p style="margin-bottom: 12px;">
-        Need immediate contractor dispatch for an active slab leak, hidden ceiling drip, or gas odor anywhere in San Diego? Call our 24/7 line for rapid routing across Downtown, Uptown, Mid-City, Coastal San Diego, Mission Valley, North City, and South Bay.
+      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">Pre-Call Leak Dispatch Checklist</h3>
+      <ul style="margin: 0 0 16px 20px; line-height: 1.75;">
+        <li><strong>1. ZIP &amp; Foundation Type:</strong> Share your San Diego neighborhood/ZIP and whether your home sits on a concrete slab or raised crawlspace.</li>
+        <li><strong>2. Curb Meter Status:</strong> With all fixtures off, check if your municipal water meter dial is moving (<a href="/hidden-water-leak-signs-city-heights/" style="color: #1d4ed8; text-decoration: underline;">10-Minute Meter Check Guide</a>).</li>
+        <li><strong>3. Leak Zone &amp; Symptoms:</strong> Note warm floor tiles, ceiling moisture, high water bills, wet lawn spots, or sulfur odors / SDG&amp;E Red Tag notices.</li>
+        <li><strong>4. Main Valve &amp; Access:</strong> Confirm whether you have shut off the main water valve and whether the curb box or crawlspace is accessible.</li>
+      </ul>
+      <p style="margin-bottom: 14px;">
+        <strong>Emergency Safety Reminder:</strong> For active indoor gas odors, evacuate immediately and call SDG&amp;E (1-800-411-7343) or 911 from outside before calling for licensed line testing.
+      </p>
+      <p style="margin-bottom: 16px;">
+        Helpful pages: <a href="/water-leak/" style="color: #1d4ed8; text-decoration: underline;">Water &amp; Slab Leak Diagnostics</a> &bull; <a href="/gas-leak/" style="color: #b45309; text-decoration: underline;">Gas Line Testing</a> &bull; <a href="/underground-slab-leak-detection/" style="color: #1d4ed8; text-decoration: underline;">Underground &amp; Slab Guide</a> &bull; <a href="/disclaimer/" style="color: #475569; text-decoration: underline;">Referral Disclosure</a>
       </p>
     `
   },
@@ -189,23 +211,22 @@ const routes = [
   {
     path: 'leak-detection-city-heights-san-diego',
     isArticle: true,
-    title: 'Leak Detection in City Heights, San Diego | Local Guide',
-    desc: 'Learn the signs of hidden leaks, how pros find them, and what pricing depends on. Call Leak Detection, San Diego at (619) 910-9411.',
+    title: 'Leak Detection in City Heights & Mid-City San Diego | Guide',
+    desc: 'Spotting hidden water, slab & gas leaks in City Heights, University Heights & Mid-City San Diego homes. Non-invasive help: (619) 910-9411.',
     h1: 'Leak Detection in City Heights, San Diego: A Friendly Homeowner’s Guide',
-    h2: 'Warning Signs, Non-Invasive Methods &amp; Local Pricing Factors',
+    h2: 'Warning Signs, Non-Invasive Locating &amp; What Affects Leak Detection Cost',
     breadcrumbName: 'City Heights Homeowner Guide',
     blogSchema: {
       "@type": "BlogPosting",
       "@id": "https://www.cityheightsleakdetectionpro.com/leak-detection-city-heights-san-diego/#article",
       "headline": "Leak Detection in City Heights, San Diego: A Friendly Homeowner’s Guide",
-      "description": "Learn the signs of hidden leaks, how pros find them, and what pricing depends on. Call Leak Detection, San Diego at (619) 910-9411.",
+      "description": "Spotting hidden water, slab & gas leaks in City Heights, University Heights & Mid-City San Diego homes. Non-invasive help: (619) 910-9411.",
       "image": "https://www.cityheightsleakdetectionpro.com/og-image.webp",
-      "keywords": "leak detection in City Heights San Diego, water leak detection university heights san diego, slab leak detection service university heights san diego, gas leak detection san diego, how much does leak detection cost, plumbers city heights ca",
       "datePublished": "2026-11-05T08:00:00-08:00",
-      "dateModified": "2026-11-15T09:00:00-08:00",
+      "dateModified": "2026-12-05T08:00:00-08:00",
       "author": {
         "@type": "Organization",
-        "name": "Leak Detection, San Diego Advisory Team"
+        "name": "Leak Detection, San Diego Editorial Desk"
       },
       "publisher": {
         "@type": "Organization",
@@ -216,20 +237,23 @@ const routes = [
     },
     bodySnippet: `
       <p style="margin-bottom: 12px;">
-        A tiny drip behind a wall can quietly waste thousands of gallons of water, pad your bills, and invite mold long before a stain appears. For City Heights homeowners—many living in older bungalows and mid-century homes along University Ave, Fairmount Ave, and 43rd St—early <strong>leak detection in City Heights, San Diego</strong> prevents gradual pipe corrosion and shifting clay soil from turning into costly structural repairs.
+        A tiny drip behind a wall can quietly waste thousands of gallons of water, pad your bills, and invite mold long before a stain appears. Across City Heights, University Heights, Normal Heights, and Mid-City San Diego&mdash;from 1920s craftsman bungalows off University Ave and Adams Ave to mid-century slab homes and courtyard apartments near Fairmount Ave, 43rd St, and El Cajon Blvd&mdash;aging galvanized supply lines, sub-slab copper pinholes, and expansive canyon clay soils make early non-invasive leak locating essential.
       </p>
       <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">Common Signs of a Hidden Water or Gas Leak</h3>
       <ul style="margin: 0 0 16px 20px; line-height: 1.75;">
-        <li><strong>Water Leaks:</strong> Unexplained water bill climbs, damp drywall, musty odors, sound of running water when fixtures are off, or warm patches on tile and hardwood floors.</li>
-        <li><strong>Gas Leaks:</strong> Rotten-egg odor near appliances, hissing sounds near pipes, or dead grass patches above buried lines. <em>If you smell gas, evacuate immediately and call 911 or SDG&amp;E (1-800-411-7343).</em></li>
+        <li><strong>Water &amp; Slab Leaks:</strong> Unexplained City of San Diego Public Utilities bill climbs, damp baseboards or drywall, musty closet odors, sound of running water when fixtures are off, or warm patches on tile and hardwood floors.</li>
+        <li><strong>Gas Leaks:</strong> Rotten-egg odor near appliances, hissing sounds near pipes, or dead grass patches above buried lines. <em>If you smell gas indoors, evacuate immediately and call 911 or SDG&amp;E (1-800-411-7343).</em></li>
       </ul>
-      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">How Professionals Find Leaks Non-Invasively</h3>
+      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">How Licensed Specialists Locate Leaks Non-Invasively</h3>
       <p style="margin-bottom: 12px;">
-        Specialists use acoustic ground listening microphones, FLIR thermal imaging cameras, moisture probes, and sensitive electronic gas sniffers to pinpoint slab, wall, and yard pipe leaks without breaking open walls or floors.
+        Rather than tearing open plaster walls or jackhammering floors blindly, vetted CSLB-licensed contractors start with a municipal curb-box meter isolation check, then use electro-acoustic ground microphones, FLIR infrared thermal cameras, moisture probes, inert tracer gas, and calibrated digital gas sniffers to pinpoint slab, wall, and yard leaks within inches.
       </p>
-      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">What Affects Leak Detection Cost?</h3>
+      <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">What Affects Leak Detection &amp; Repair Scope?</h3>
       <p style="margin-bottom: 14px;">
-        Basic fixture checks typically cost $125&ndash;$225, concealed wall leaks $175&ndash;$325, sub-slab locating $250&ndash;$450, and full natural gas pressure decay surveys $195&ndash;$350. Always request a written estimate and insurance-ready diagnostic report before work begins.
+        Diagnostic scope depends on property access (open crawlspace vs. finished tile/hardwood concrete slab), pipe depth and material, number of pressurized supply zones requiring isolation, and whether repair calls for a surgical slab spot fix or an overhead Type-A PEX reroute. Reputable contractors also provide itemized test documentation you can use for insurance claims or City of San Diego Public Utilities 120-day concealed leak bill adjustment requests.
+      </p>
+      <p style="margin-bottom: 16px;">
+        Next reads: <a href="/hidden-water-leak-signs-city-heights/" style="color: #1d4ed8; text-decoration: underline;">How to Spot a Hidden Water Leak (10-Minute Meter Check)</a> &bull; <a href="/underground-slab-leak-detection/" style="color: #1d4ed8; text-decoration: underline;">Underground &amp; Slab Leak Deep Dive</a> &bull; <a href="/water-leak/" style="color: #1d4ed8; text-decoration: underline;">Water Leak Services</a> &bull; <a href="/gas-leak/" style="color: #b45309; text-decoration: underline;">Gas Leak Testing</a>
       </p>
       <div style="margin-top: 16px;">
         <a href="tel:+16199109411" style="background: #2563eb; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block;">
@@ -252,12 +276,11 @@ const routes = [
       "headline": "Underground Water & Slab Leak Detection: How Plumbers Pinpoint Hidden Pipe Leaks Without Jackhammers",
       "description": "How underground water & slab leak detection pinpoints hidden pipe leaks in San Diego without jackhammers. Non-invasive help: (619) 910-9411.",
       "image": "https://www.cityheightsleakdetectionpro.com/og-image.webp",
-      "keywords": "water leak detection San Diego, slab leak detection San Diego, underground water leak detection, acoustic leak detection, thermal imaging leak detection, leak detection San Diego CA",
       "datePublished": "2026-10-12T08:00:00-07:00",
-      "dateModified": "2026-11-22T09:00:00-08:00",
+      "dateModified": "2026-12-05T08:00:00-08:00",
       "author": {
         "@type": "Organization",
-        "name": "Master Diagnostic Plumbing Advisory Group"
+        "name": "Leak Detection, San Diego Editorial Desk"
       },
       "publisher": {
         "@type": "Organization",
@@ -268,7 +291,7 @@ const routes = [
     },
     bodySnippet: `
       <p style="margin-bottom: 12px;">
-        When pressurized copper or PEX lines fracture beneath a concrete slab foundation or four feet underground along a yard supply main anywhere in San Diego, water tracks along gravel beds before surfacing feet away. Modern <strong>underground water leak detection</strong> eliminates exploratory trenching and jackhammering.
+        When pressurized copper or PEX lines fracture beneath a concrete slab foundation or four feet underground along a yard supply main anywhere in San Diego, water tracks along gravel beds before surfacing feet away. Modern <strong>underground water leak detection</strong> eliminates exploratory trenching and jackhammering across Clairemont, University Heights, Mira Mesa, La Jolla, and City Heights homes.
       </p>
       <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">4 Non-Invasive Subsurface Technologies</h3>
       <ul style="margin: 0 0 16px 20px; line-height: 1.75;">
@@ -277,6 +300,9 @@ const routes = [
         <li><strong>Inert Tracer Gas (Nitrogen/Helium):</strong> Escapes microscopic cracks in deep yard lines and is traced from above ground.</li>
         <li><strong>Static Line Pressure &amp; Pipe Tracing:</strong> Maps exact copper conduit paths prior to targeted spot repair or overhead PEX rerouting.</li>
       </ul>
+      <p style="margin-bottom: 16px;">
+        Explore our <a href="/water-leak/" style="color: #1d4ed8; text-decoration: underline;">San Diego Water &amp; Slab Leak Detection</a> service page, compare <a href="/leak-detection-and-repair-guide/" style="color: #1d4ed8; text-decoration: underline;">Spot Repair vs. PEX Rerouting</a>, or start with the <a href="/hidden-water-leak-signs-city-heights/" style="color: #1d4ed8; text-decoration: underline;">10-Minute Meter Check</a>.
+      </p>
       <div style="margin-top: 16px;">
         <a href="tel:+16199109411" style="background: #2563eb; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block;">
           📞 Book Non-Invasive Slab Detection: (619) 910-9411
@@ -298,12 +324,11 @@ const routes = [
       "headline": "The Complete Guide to Leak Detection and Leak Repair in San Diego, CA",
       "description": "Complete leak detection & repair guide for San Diego homeowners. Learn how acoustic sensors, thermal imaging & slab repairs work. Call (619) 910-9411.",
       "image": "https://www.cityheightsleakdetectionpro.com/og-image.webp",
-      "keywords": "leak detection San Diego, leak repair San Diego, non-invasive leak detection, slab leak repair San Diego, San Diego water leak locating",
       "datePublished": "2026-10-01T08:00:00-07:00",
-      "dateModified": "2026-11-22T09:00:00-08:00",
+      "dateModified": "2026-12-05T08:00:00-08:00",
       "author": {
         "@type": "Organization",
-        "name": "San Diego Leak Detection Editorial Team"
+        "name": "Leak Detection, San Diego Editorial Desk"
       },
       "publisher": {
         "@type": "Organization",
@@ -320,8 +345,11 @@ const routes = [
       <ul style="margin: 0 0 16px 20px; line-height: 1.75;">
         <li><strong>Surgical Spot Repair:</strong> Opens only a small targeted access point directly above the located pipe break.</li>
         <li><strong>Overhead PEX Reroute:</strong> Bypasses corroded under-slab copper completely by routing Type-A PEX cleanly through attics and walls.</li>
-        <li><strong>Gas Safety &amp; Pressure Certification:</strong> Digital manometer leak testing and utility clearance for older San Diego gas lines.</li>
+        <li><strong>Gas Safety &amp; Pressure Certification:</strong> Digital manometer leak testing and SDG&amp;E utility clearance for older San Diego gas lines.</li>
       </ul>
+      <p style="margin-bottom: 16px;">
+        Related resources: <a href="/water-leak/" style="color: #1d4ed8; text-decoration: underline;">Water Leak Services</a> &bull; <a href="/gas-leak/" style="color: #b45309; text-decoration: underline;">Gas Line Testing</a> &bull; <a href="/underground-slab-leak-detection/" style="color: #1d4ed8; text-decoration: underline;">Subsurface &amp; Slab Technology Deep Dive</a>
+      </p>
       <div style="margin-top: 16px;">
         <a href="tel:+16199109411" style="background: #2563eb; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block;">
           📞 Dispatch San Diego Specialist: (619) 910-9411
@@ -341,14 +369,13 @@ const routes = [
       "@type": "BlogPosting",
       "@id": "https://www.cityheightsleakdetectionpro.com/hidden-water-leak-signs-city-heights/#article",
       "headline": "Is Your City Heights Home Hiding a Water Leak?",
-      "description": "Higher water bill, damp smell, or a sound in the walls? Learn how City Heights homeowners can spot a hidden leak early. Call (619) 910-9411.",
+      "description": "Higher water bill, damp smell, or a sound in the walls? Learn how San Diego homeowners can spot a hidden leak early. Call (619) 910-9411.",
       "image": "https://www.cityheightsleakdetectionpro.com/og-image.webp",
-      "keywords": "hidden water leak signs, water leak City Heights, how to spot a hidden water leak, water meter leak check, City Heights leak detection",
       "datePublished": "2026-11-18T08:00:00-08:00",
-      "dateModified": "2026-11-18T08:00:00-08:00",
+      "dateModified": "2026-12-05T08:00:00-08:00",
       "author": {
         "@type": "Organization",
-        "name": "Leak Detection, San Diego Editorial Team"
+        "name": "Leak Detection, San Diego Editorial Desk"
       },
       "publisher": {
         "@type": "Organization",
@@ -359,7 +386,7 @@ const routes = [
     },
     bodySnippet: `
       <p style="margin-bottom: 12px;">
-        Most leaks don’t announce themselves. There’s no flood and no dramatic burst pipe, just a small change somewhere that’s easy to shrug off. For City Heights homeowners, learning to notice those small changes is one of the cheapest ways to protect a house.
+        Most leaks don’t announce themselves. There’s no flood and no dramatic burst pipe, just a small change somewhere that’s easy to shrug off. For City Heights and San Diego homeowners, learning to notice those small changes is one of the cheapest ways to protect a house.
       </p>
       <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">Start With Your Water Bill</h3>
       <p style="margin-bottom: 12px;">
@@ -379,7 +406,10 @@ const routes = [
       </p>
       <h3 style="font-size: 17px; color: #0f172a; margin: 16px 0 8px; font-weight: 700;">When to Call a Professional &amp; What to Do While You Wait</h3>
       <p style="margin-bottom: 14px;">
-        If the meter keeps moving or older City Heights pipes show signs of corrosion, specialists use listening equipment, thermal imaging, and moisture readings to keep repairs small and targeted. Shut off the main water valve if needed, photograph damp stains, avoid opening walls yourself, and keep notes for your insurance claim.
+        If the meter keeps moving or older City Heights pipes show signs of corrosion, specialists use listening equipment, thermal imaging, and moisture readings to keep repairs small and targeted. Shut off the main water valve if needed, photograph damp stains, avoid opening walls yourself, and keep notes for your insurance claim or City of San Diego PUD leak adjustment request.
+      </p>
+      <p style="margin-bottom: 16px;">
+        Continue reading: <a href="/water-leak/" style="color: #1d4ed8; text-decoration: underline;">Water &amp; Slab Leak Detection Services</a> &bull; <a href="/leak-detection-city-heights-san-diego/" style="color: #1d4ed8; text-decoration: underline;">City Heights Homeowner’s Guide</a> &bull; <a href="/underground-slab-leak-detection/" style="color: #1d4ed8; text-decoration: underline;">Slab Leak Deep Dive</a>
       </p>
       <div style="margin-top: 16px;">
         <a href="tel:+16199109411" style="background: #2563eb; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block;">
@@ -397,7 +427,7 @@ const routes = [
     breadcrumbName: 'Privacy Policy',
     bodySnippet: `
       <p style="margin-bottom: 12px;">
-        Leak Detection, San Diego respects your privacy. This policy explains how we collect, use, and protect your information when you request leak detection contractor services across San Diego, CA through our central hub at 3431 43rd St, San Diego CA 92105.
+        Leak Detection, San Diego respects your privacy. This policy explains how we collect, use, and protect your information when you call (619) 910-9411 or request leak detection contractor services across San Diego, CA through our central hub at 3431 43rd St, San Diego CA 92105.
       </p>
     `
   },

@@ -28,79 +28,79 @@ export const SitemapPage: React.FC<SitemapPageProps> = ({ onNavigate }) => {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/water-leak/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/gas-leak/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/blog/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/leak-detection-city-heights-san-diego/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/underground-slab-leak-detection/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/leak-detection-and-repair-guide/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/hidden-water-leak-signs-city-heights/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/about/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/contact/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/privacy/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/disclaimer/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.cityheightsleakdetectionpro.com/sitemap/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -151,8 +151,8 @@ export const SitemapPage: React.FC<SitemapPageProps> = ({ onNavigate }) => {
       loc: 'https://www.cityheightsleakdetectionpro.com/leak-detection-city-heights-san-diego/',
       path: '/leak-detection-city-heights-san-diego/',
       page: 'leak-detection-city-heights-san-diego' as Page,
-      title: 'Leak Detection in City Heights, San Diego | Local Guide',
-      desc: 'Learn the signs of hidden leaks, how pros find them, and what pricing depends on. Call Leak Detection, San Diego at (619) 910-9411.',
+      title: 'Leak Detection in City Heights & Mid-City San Diego | Guide',
+      desc: 'Spotting hidden water, slab & gas leaks in City Heights, University Heights & Mid-City San Diego homes. Non-invasive help: (619) 910-9411.',
       priority: '0.9',
       changefreq: 'weekly',
       icon: <FileText className="w-5 h-5 text-blue-500" />

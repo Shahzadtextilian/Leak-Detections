@@ -83,8 +83,8 @@ export default function App() {
         desc: 'Explore San Diego leak detection guides covering hidden water leak signs, slab leak locating, acoustic testing, and targeted pipe repair methods.'
       },
       'leak-detection-city-heights-san-diego': {
-        title: 'Leak Detection in City Heights, San Diego | Local Guide',
-        desc: 'Learn the signs of hidden leaks, how pros find them, and what pricing depends on. Call Leak Detection, San Diego at (619) 910-9411.'
+        title: 'Leak Detection in City Heights & Mid-City San Diego | Guide',
+        desc: 'Spotting hidden water, slab & gas leaks in City Heights, University Heights & Mid-City San Diego homes. Non-invasive help: (619) 910-9411.'
       },
       'underground-slab-leak-detection': {
         title: 'Underground Water & Slab Leak Detection | San Diego CA',

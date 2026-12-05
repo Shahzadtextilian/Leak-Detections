@@ -32,8 +32,8 @@ export const BLOG_POSTS: BlogPost[] = [
     badge: 'Homeowner Diagnostic Guide',
     readTime: '6 min read',
     publishDate: '2026-10-01',
-    updateDate: '2026-11-22',
-    author: 'San Diego Leak Detection Editorial Team',
+    updateDate: '2026-12-05',
+    author: 'Leak Detection, San Diego Editorial Desk',
     featuredImage: APP_IMAGES.heroWaterLeak,
     imageAlt: 'Licensed technician performing acoustic leak detection on a concrete slab in San Diego CA',
     targetKeywords: [
@@ -56,8 +56,8 @@ export const BLOG_POSTS: BlogPost[] = [
     badge: 'Advanced Diagnostic Deep Dive',
     readTime: '8 min read',
     publishDate: '2026-10-12',
-    updateDate: '2026-11-22',
-    author: 'Master Diagnostic Plumbing Advisory Group',
+    updateDate: '2026-12-05',
+    author: 'Leak Detection, San Diego Editorial Desk',
     featuredImage: APP_IMAGES.thermalImaging,
     imageAlt: 'Infrared FLIR thermal imaging camera identifying hidden sub-slab water leak temperature differentials under concrete floor',
     targetKeywords: [
@@ -67,8 +67,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'hidden water leak detection',
       'electronic leak detection',
       'acoustic leak detection',
-      'thermal imaging leak detection',
-      'leak detection San Diego CA'
+      'thermal imaging leak detection'
     ],
     canonicalUrl: 'https://www.cityheightsleakdetectionpro.com/underground-slab-leak-detection/'
   },
@@ -77,23 +76,22 @@ export const BLOG_POSTS: BlogPost[] = [
     routePage: 'leak-detection-city-heights-san-diego',
     title: 'Leak Detection in City Heights, San Diego: A Friendly Homeowner’s Guide',
     shortTitle: 'City Heights Homeowner Guide',
-    metaTitle: 'Leak Detection in City Heights, San Diego | Local Guide',
-    metaDesc: 'Learn the signs of hidden leaks, how pros find them, and what pricing depends on. Call Leak Detection, San Diego at (619) 910-9411.',
-    excerpt: 'A practical, friendly guide for City Heights homeowners on hidden water, slab, and gas leaks: warning signs, non-invasive diagnostic tools, cost factors, and finding licensed local pros.',
+    metaTitle: 'Leak Detection in City Heights & Mid-City San Diego | Guide',
+    metaDesc: 'Spotting hidden water, slab & gas leaks in City Heights, University Heights & Mid-City San Diego homes. Non-invasive help: (619) 910-9411.',
+    excerpt: 'A practical local guide for City Heights and Mid-City San Diego homeowners on hidden water, slab, and gas leaks: older-home plumbing risks, non-invasive diagnostics, what affects cost, and hiring CSLB-licensed pros.',
     badge: 'City Heights Homeowner Guide',
     readTime: '7 min read',
     publishDate: '2026-11-05',
-    updateDate: '2026-11-23',
-    author: 'Leak Detection, San Diego Advisory Team',
+    updateDate: '2026-12-05',
+    author: 'Leak Detection, San Diego Editorial Desk',
     featuredImage: APP_IMAGES.heroWaterLeak,
     imageAlt: 'Non-invasive acoustic leak detection technician pinpointing hidden water leak in City Heights San Diego home',
     targetKeywords: [
-      'leak detection in City Heights San Diego',
-      'water leak detection university heights san diego',
-      'slab leak detection service university heights san diego',
-      'gas leak detection san diego',
-      'how much does leak detection cost',
-      'plumbers city heights ca'
+      'City Heights leak detection',
+      'Mid-City San Diego water leak detection',
+      'University Heights slab leak locating',
+      'San Diego older home pipe corrosion',
+      'non-invasive leak detection factors'
     ],
     canonicalUrl: 'https://www.cityheightsleakdetectionpro.com/leak-detection-city-heights-san-diego/'
   },
@@ -108,8 +106,8 @@ export const BLOG_POSTS: BlogPost[] = [
     badge: 'Homeowner Leak Checklist',
     readTime: '5 min read',
     publishDate: '2026-11-18',
-    updateDate: '2026-11-23',
-    author: 'Leak Detection, San Diego Editorial Team',
+    updateDate: '2026-12-05',
+    author: 'Leak Detection, San Diego Editorial Desk',
     featuredImage: APP_IMAGES.thermalImaging,
     imageAlt: 'Technician checking interior wall for hidden moisture and water leaks with thermal imaging in City Heights home',
     targetKeywords: [

@@ -377,6 +377,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 alt="Technician inspecting interior wall for hidden moisture and water leaks with thermal imaging in City Heights home"
                 width={800}
                 height={420}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-72 sm:h-96 object-cover"
               />
               <div className="bg-slate-100 border-t border-slate-200 text-slate-700 text-xs px-4 py-2.5 flex items-center justify-between">
@@ -476,6 +478,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 alt="Acoustic ground microphone locating an underground or sub-slab water leak in City Heights San Diego"
                 width={800}
                 height={420}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-72 sm:h-96 object-cover"
               />
               <div className="bg-slate-100 border-t border-slate-200 text-slate-700 text-xs px-4 py-2.5 flex items-center justify-between">
@@ -649,6 +653,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 alt="Non-invasive acoustic leak detection technician pinpointing hidden water leak in City Heights San Diego home"
                 width={800}
                 height={420}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-72 sm:h-96 object-cover"
               />
               <div className="bg-slate-100 border-t border-slate-200 text-slate-700 text-xs px-4 py-2.5 flex items-center justify-between">
@@ -667,7 +673,18 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 Many City Heights homes were built decades ago, and pipes don’t last forever. Corrosion, shifting soil, and old fittings can all lead to slow leaks that go unnoticed for months. The damage is rarely dramatic at first. It’s gradual, which is exactly why it gets expensive.
               </p>
               <p>
-                Whether you live in a classic 1920s Spanish Revival bungalow along University Avenue, a mid-century home near Wightman Street, or a renovated multifamily property in 92105, subterranean copper and galvanized pipes undergo constant stress from San Diego&apos;s hard water minerals and reactive clay soil. Early <strong>leak detection in City Heights San Diego</strong> catches micro-fractures before foundation slab cracks, drywall rot, or mold outbreaks force emergency structural renovations.
+                Whether you live in a classic 1920s craftsman bungalow along University Avenue, a mid-century property near Wightman Street, or a renovated multifamily building in 92105, buried copper and galvanized supply lines undergo constant stress from mineral-rich municipal water and seasonal clay soil expansion. Early leak detection in City Heights catches micro-fractures before slab movement, drywall rot, or mold forces structural renovations. You can also run a quick{' '}
+                <a
+                  href="/hidden-water-leak-signs-city-heights/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('hidden-water-leak-signs-city-heights');
+                  }}
+                  className="text-blue-700 font-semibold underline hover:text-blue-900"
+                >
+                  ten-minute curb meter leak check
+                </a>{' '}
+                to verify continuous flow before scheduling diagnostics.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
@@ -784,6 +801,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 alt="Infrared FLIR thermal imaging camera identifying hidden sub-slab water leak temperature differentials under concrete floor"
                 width={800}
                 height={420}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-72 sm:h-96 object-cover"
               />
               <div className="bg-slate-100 border-t border-slate-200 text-slate-700 text-xs px-4 py-2.5 flex items-center justify-between">
@@ -799,7 +818,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 <span>How Professionals Find Leaks Without Tearing Up Your Home</span>
               </h2>
               <p>
-                Decades ago, finding a buried leak involved sledgehammers, exploratory trenches, and ripped-apart drywall. Modern diagnostic specialists use high-precision non-destructive technologies that identify the source down to the exact inch:
+                Decades ago, locating a buried leak often meant exploratory demolition through tile, concrete, or lath-and-plaster walls. Today, independent diagnostic specialists matched through our network rely on targeted, non-destructive testing methods:
               </p>
 
               <div className="space-y-4">
@@ -807,10 +826,10 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 <div className="border border-slate-200 rounded-2xl p-5 sm:p-6 bg-white space-y-3 shadow-xs">
                   <h3 className="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <Search className="w-5 h-5 text-blue-600" />
-                    <span>Water Leak Detection</span>
+                    <span>Interior Wall &amp; Domestic Supply Water Leaks</span>
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    Technicians use acoustic listening devices, thermal cameras, and moisture meters to find the exact source of a leak without breaking walls open. Acoustic ground microphones capture the distinct frequency sound of pressurized water escaping tiny pinholes. Homeowners in nearby neighborhoods often search for <strong>water leak detection university heights san diego</strong>, and the same non-invasive methods apply across the area.
+                    Matched CSLB-licensed specialists pair acoustic ground microphones, infrared thermal imaging, and calibrated moisture meters to isolate pressurized leaks behind plaster, stucco, or cabinetry without random drywall cuts. Whether you own a home in City Heights, University Heights, or Normal Heights, non-invasive diagnostics pinpoint the exact riser or fitting first.
                   </p>
                 </div>
 
@@ -818,10 +837,21 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 <div className="border border-slate-200 rounded-2xl p-5 sm:p-6 bg-white space-y-3 shadow-xs">
                   <h3 className="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <Layers className="w-5 h-5 text-indigo-600" />
-                    <span>Slab Leaks</span>
+                    <span>Concrete Slab &amp; Under-Floor Leaks</span>
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    When pipes run beneath a concrete foundation, finding a leak is tricky. Specialists listen for escaping water and map the line’s path using electromagnetic pipe transmitters. Residents nearby looking for a <strong>slab leak detection service university heights san diego</strong> will find that pinpointing the exact spot first keeps repairs small and targeted, avoiding arbitrary jackhammering through expensive flooring.
+                    When copper pipes run underneath a concrete foundation, tracing the path accurately is essential before touching flooring. Specialists isolate hot and cold manifolds, trace pipe runs electromagnetically, and listen acoustically to keep repairs confined to a small targeted spot—or route a clean overhead bypass. Explore our{' '}
+                    <a
+                      href="/underground-slab-leak-detection/"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        onNavigate('underground-slab-leak-detection');
+                      }}
+                      className="text-blue-700 font-semibold underline hover:text-blue-900"
+                    >
+                      technical guide to sub-slab detection methods
+                    </a>{' '}
+                    to compare tools and options.
                   </p>
                 </div>
 
@@ -829,10 +859,21 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 <div className="border border-slate-200 rounded-2xl p-5 sm:p-6 bg-white space-y-3 shadow-xs">
                   <h3 className="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <Flame className="w-5 h-5 text-amber-600" />
-                    <span>Gas Lines</span>
+                    <span>Natural Gas &amp; Propane Line Surveys</span>
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    <strong>Gas leak detection san diego</strong> services rely on sensitive electronic detectors that spot even tiny amounts of escaping gas down to single parts per million (PPM). For larger properties or older systems, <strong>gas leak survey companies</strong> can inspect an entire network of lines and document the results with digital manometer pressure decay readouts, providing certified documentation for city inspectors and utilities.
+                    For suspected gas line leaks once SDG&amp;E or emergency crews have secured the property, licensed specialists use combustible gas detectors sensitive to single parts per million (PPM) along with digital manometers for full-system pressure decay testing. View our{' '}
+                    <a
+                      href="/gas-leak/"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        onNavigate('gas-leak');
+                      }}
+                      className="text-amber-700 font-semibold underline hover:text-amber-900"
+                    >
+                      San Diego gas leak testing and red-tag clearance page
+                    </a>{' '}
+                    for utility safety steps.
                   </p>
                 </div>
               </div>
@@ -845,6 +886,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 alt="Electronic gas detector sniffer inspecting gas line valves and meters in San Diego"
                 width={800}
                 height={420}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-72 sm:h-96 object-cover"
               />
               <div className="bg-slate-100 border-t border-slate-200 text-slate-700 text-xs px-4 py-2.5 flex items-center justify-between">
@@ -853,113 +896,47 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
               </div>
             </div>
 
-            {/* Section 4: What Does Leak Detection Cost? */}
+            {/* Section 4: What Affects Leak Detection Cost? */}
             <section className="space-y-4">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
                 <DollarSign className="w-6 h-6 text-emerald-600 shrink-0" />
-                <span>What Does Leak Detection Cost? (2026 Price Guide)</span>
+                <span>What Drives Leak Detection Costs in City Heights &amp; San Diego</span>
               </h2>
               <p>
-                Let’s tackle the question on everyone’s mind: <strong>how much does leak detection cost?</strong> It depends. <strong>Leak detection costs</strong> usually reflect the type of leak, how hard it is to reach, and how long the search takes. A simple under-sink check is a different job from a hunt beneath a foundation.
+                Diagnostic estimates depend on the pipe location, access difficulty, and the instrumentation required to isolate the break cleanly. Checking an exposed under-sink shutoff takes far less time than tracing an unmapped copper line buried beneath a tiled concrete foundation.
               </p>
 
               {/* Factors That Affect Pricing */}
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6 space-y-3">
-                <h3 className="font-bold text-slate-900 text-base">Key Factors That Affect Pricing:</h3>
+                <h3 className="font-bold text-slate-900 text-base">Primary Factors Contractors Evaluate:</h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-slate-700">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                    <span><strong>Slab leaks:</strong> <strong>Slab leak detection cost</strong> tends to run higher because specialists need advanced equipment (ultrasonic ground microphones, thermal cameras) and more time to map subterranean foundation lines.</span>
+                    <span><strong>Slab &amp; Subsurface Depth:</strong> Locating beneath thick concrete slabs, pavers, or deep yard laterals often requires multiple tools—such as pressure isolation, acoustic ground probes, thermal cameras, or inert tracer gas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                    <span><strong>Gas leaks:</strong> <strong>Gas leak detection cost</strong> depends on the size of the property and the number of lines inspected, especially when multi-unit manifolds or long yard runs require pressure decay testing.</span>
+                    <span><strong>Gas System Complexity:</strong> Multi-unit manifolds, buried patio/ADU lines, and SDG&amp;E red-tag pressure decay certifications take longer to test and document than single appliance connectors.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                    <span><strong>Search time:</strong> <strong>Leak locating cost</strong> can climb when pipes are buried, hidden behind finished walls, or hard to trace due to non-standard post-war plumbing layouts.</span>
+                    <span><strong>Legacy Plumbing Layouts:</strong> Older City Heights and Mid-City homes remodeled across different decades frequently have mixed galvanized, copper, and PEX runs without shutoff diagrams.</span>
                   </li>
                 </ul>
               </div>
 
-              {/* 2026 Homeowner Pricing Reference Table */}
-              <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm bg-white pt-2">
-                <table className="w-full text-left text-xs sm:text-sm text-slate-700">
-                  <thead className="bg-sky-100 text-slate-900 border-b border-sky-200 font-semibold text-xs uppercase tracking-wider">
-                    <tr>
-                      <th className="py-3.5 px-4 sm:px-6">Service Type</th>
-                      <th className="py-3.5 px-4">2026 Typical Cost Range</th>
-                      <th className="py-3.5 px-4">Diagnostic Method</th>
-                      <th className="py-3.5 px-4 sm:px-6">What Is Included</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-200">
-                    <tr className="hover:bg-slate-50 transition-colors">
-                      <td className="py-3 px-4 sm:px-6 font-bold text-slate-900">
-                        Basic Fixture &amp; Exposed Pipe Check
-                      </td>
-                      <td className="py-3 px-4 font-extrabold text-blue-700 whitespace-nowrap">
-                        $125 &ndash; $225
-                      </td>
-                      <td className="py-3 px-4 text-slate-600">Visual, Dye &amp; Pressure Gauge</td>
-                      <td className="py-3 px-4 sm:px-6 text-slate-600">Under-sink, toilets, angle stops, hose bibbs</td>
-                    </tr>
-                    <tr className="hover:bg-slate-50 transition-colors bg-slate-50/50">
-                      <td className="py-3 px-4 sm:px-6 font-bold text-slate-900">
-                        Interior Wall &amp; Ceiling Leak Detection
-                      </td>
-                      <td className="py-3 px-4 font-extrabold text-blue-700 whitespace-nowrap">
-                        $175 &ndash; $325
-                      </td>
-                      <td className="py-3 px-4 text-slate-600">FLIR Thermal &amp; Moisture Probes</td>
-                      <td className="py-3 px-4 sm:px-6 text-slate-600">Concealed risers without drywall cuts</td>
-                    </tr>
-                    <tr className="hover:bg-slate-50 transition-colors">
-                      <td className="py-3 px-4 sm:px-6 font-bold text-slate-900">
-                        Foundation Slab Leak Locating
-                      </td>
-                      <td className="py-3 px-4 font-extrabold text-blue-700 whitespace-nowrap">
-                        $250 &ndash; $450
-                      </td>
-                      <td className="py-3 px-4 text-slate-600">Acoustic Microphones &amp; Tracer Gas</td>
-                      <td className="py-3 px-4 sm:px-6 text-slate-600">Pinpoints sub-slab supply lines within inches</td>
-                    </tr>
-                    <tr className="hover:bg-slate-50 transition-colors bg-slate-50/50">
-                      <td className="py-3 px-4 sm:px-6 font-bold text-slate-900">
-                        Natural Gas Leak Survey &amp; Decay Test
-                      </td>
-                      <td className="py-3 px-4 font-extrabold text-blue-700 whitespace-nowrap">
-                        $195 &ndash; $350
-                      </td>
-                      <td className="py-3 px-4 text-slate-600">Digital Manometer &amp; PPM Sniffers</td>
-                      <td className="py-3 px-4 sm:px-6 text-slate-600">Full system safety check &amp; SDG&amp;E compliance report</td>
-                    </tr>
-                    <tr className="hover:bg-slate-50 transition-colors">
-                      <td className="py-3 px-4 sm:px-6 font-bold text-slate-900">
-                        Underground Yard Water Main Line
-                      </td>
-                      <td className="py-3 px-4 font-extrabold text-blue-700 whitespace-nowrap">
-                        $275 &ndash; $495
-                      </td>
-                      <td className="py-3 px-4 text-slate-600">Electromagnetic Pipe Locators</td>
-                      <td className="py-3 px-4 sm:px-6 text-slate-600">Meter-to-house service lateral tracing</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              {/* Getting a Fair Price Subsection */}
+              {/* Getting a Fair Written Estimate Subsection */}
               <div className="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-5 sm:p-6 space-y-3">
                 <h3 className="font-bold text-emerald-950 text-base flex items-center gap-2">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-                  <span>How Homeowners Can Ensure a Fair Price</span>
+                  <span>How Homeowners Can Protect Their Budget &amp; Documentation</span>
                 </h3>
                 <p className="text-xs sm:text-sm text-emerald-950 leading-relaxed">
-                  Always ask for a <strong>leak detection cost estimate</strong> in writing before work begins. It also helps to know whether the <strong>cost of leak detection</strong> includes a written report for your insurance company. Before agreeing to any <strong>cost for leak detection</strong>, ask whether repairs are bundled in or billed separately. A transparent provider will happily explain every line item.
+                  Always confirm an upfront written scope with your matched contractor before testing begins, including whether leak locating is billed separately from pipe repair and whether you receive a written diagnostic report.
                 </p>
-                <div className="text-xs text-emerald-900 bg-white/80 p-3 rounded-xl border border-emerald-100 flex items-center gap-2">
-                  <Sparkles className="w-4 h-4 text-emerald-600 shrink-0" />
-                  <span><strong>Insurance Tip:</strong> Many California homeowners insurance policies cover the <em>cost of leak detection and tear-out</em> to access a ruptured pipe, even when basic plumbing repairs are excluded. A detailed diagnostic report accelerates your claim.</span>
+                <div className="text-xs text-emerald-900 bg-white/80 p-3 rounded-xl border border-emerald-100 flex items-start gap-2">
+                  <Sparkles className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span><strong>Utility &amp; Insurance Tip:</strong> For concealed non-irrigation pipe leaks, the City of San Diego Public Utilities Department reviews Leak Adjustment Requests submitted within <strong>120 days</strong> of the first high bill with a licensed plumber&apos;s repair invoice. Keep photos and all diagnostic documentation for both your insurer and the city.</span>
                 </div>
               </div>
             </section>
@@ -971,6 +948,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 alt="CSLB licensed plumber inspecting and repairing water lines in City Heights CA"
                 width={800}
                 height={420}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-72 sm:h-96 object-cover"
               />
               <div className="bg-slate-100 border-t border-slate-200 text-slate-700 text-xs px-4 py-2.5 flex items-center justify-between">
@@ -983,13 +962,10 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
             <section className="space-y-4">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
                 <User className="w-6 h-6 text-blue-600 shrink-0" />
-                <span>Choosing the Right Local Help in City Heights, CA</span>
+                <span>Choosing Qualified Plumbers &amp; Leak Specialists in City Heights</span>
               </h2>
               <p>
-                Leak finding and leak repair are sometimes handled by different people. If a problem turns out to need a fix, <strong>plumbers city heights ca</strong> are a natural next call. It’s worth checking licenses, reviews, and whether they offer warranties on their work.
-              </p>
-              <p>
-                At <strong>Leak Detection, San Diego</strong>, we maintain a pre-screened, qualified contractor network of licensed California plumbers (CSLB C-36). When you request service, you are connected directly with verified professionals who arrive equipped with high-grade acoustic, thermal, and electronic diagnostic gear.
+                Diagnostic locating and permanent pipe repair require different skill sets, and not every general plumber carries acoustic or tracer-gas gear. Through <strong>Leak Detection, San Diego</strong>, property owners are connected with independent, pre-screened California State License Board (CSLB C-36) plumbing contractors equipped for both pinpointing and targeted repairs.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
@@ -1003,22 +979,33 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 </div>
                 <div className="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-1">
                   <div className="font-bold text-xs text-slate-900">3. Written Workmanship Warranty</div>
-                  <div className="text-[11px] text-slate-600">Confirm parts, labor, and re-testing are covered under written service warranties.</div>
+                  <div className="text-[11px] text-slate-600">Confirm parts, labor, and re-testing are covered under written service warranties directly with your contractor.</div>
                 </div>
               </div>
             </section>
 
-            {/* Section 6: Searching Beyond City Heights */}
+            {/* Section 6: Mid-City Neighborhoods & Housing Characteristics */}
             <section className="space-y-4">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
                 <MapPin className="w-6 h-6 text-cyan-600 shrink-0" />
-                <span>Searching Beyond City Heights: What Homeowners Everywhere Should Know</span>
+                <span>City Heights, University Heights &amp; Mid-City Plumbing Profiles</span>
               </h2>
               <p>
-                Some readers may be looking for help in other areas. People searching for <strong>lake city leak detection</strong> or <strong>slab leak detection cherry hill</strong> will find the same principles apply: look for non-invasive methods, clear pricing, and local experience.
+                Homes across City Heights (Teralta, Azalea Park, Fairmount Village, Fox Canyon, and Chollas Creek) and neighboring Mid-City communities—including University Heights, Normal Heights, North Park, and Kensington—share overlapping architectural eras. Pre-1950s raised-foundation cottages often hide corroded galvanized steel nipples and aging cast-iron drain lines beneath crawlspaces, whereas remodeled properties and post-war tracts frequently conceal copper manifolds under concrete slabs.
               </p>
               <p>
-                Whether you are managing a rental property on the East Coast or dealing with high water bills across San Diego County (from North Park and Normal Heights to El Cajon and Chula Vista), never accept blind demolition. Quality diagnostic technicians anywhere will follow the same gold standard: isolate, electronically pinpoint, document, and preserve your property&apos;s finishes.
+                Because every era fails differently, matched technicians begin with zone isolation and non-invasive diagnostics before recommending either a targeted spot repair or an overhead{' '}
+                <a
+                  href="/water-leak/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('water-leak');
+                  }}
+                  className="text-blue-700 font-semibold underline hover:text-blue-900"
+                >
+                  San Diego water and slab leak service
+                </a>{' '}
+                solution.
               </p>
             </section>
 
@@ -1026,13 +1013,13 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
             <section className="bg-gradient-to-br from-sky-100 via-blue-50 to-white border border-sky-200 text-slate-900 rounded-3xl p-6 sm:p-8 lg:p-10 shadow-sm space-y-6">
               <div className="space-y-2">
                 <span className="text-xs font-bold uppercase tracking-wider text-blue-800 bg-white px-3 py-1 rounded-full border border-blue-200 inline-block">
-                  City Heights Priority Dispatch
+                  City Heights Dispatch Hub &bull; 92105
                 </span>
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
-                  Suspect a Leak? Talk to a Local Team
+                  Suspect a Leak? Connect with a Local Specialist
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 max-w-2xl leading-relaxed">
-                  If you notice any of the warning signs above, don’t wait for the damage to spread. <strong className="text-slate-900">Leak Detection, San Diego</strong> serves homeowners and property owners throughout City Heights and the entire City of San Diego.
+                  If you notice warning signs or a spinning curb meter, don’t wait for structural water damage. <strong className="text-slate-900">Leak Detection, San Diego</strong> connects homeowners and property managers throughout City Heights, University Heights, and the entire City of San Diego with independent CSLB-licensed pros.
                 </p>
               </div>
 
@@ -1116,6 +1103,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 alt="Infrared FLIR thermal imaging camera identifying hidden sub-slab water leak temperature differentials under concrete floor"
                 width={800}
                 height={420}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-72 sm:h-96 object-cover"
               />
               <div className="bg-slate-100 border-t border-slate-200 text-slate-700 text-xs px-4 py-2.5 flex items-center justify-between">
@@ -1427,6 +1416,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, initialSlug }) =
                 alt="Licensed technician performing acoustic leak detection on a concrete slab in San Diego CA"
                 width={800}
                 height={420}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-72 sm:h-96 object-cover"
               />
               <div className="bg-slate-100 border-t border-slate-200 text-slate-700 text-xs px-4 py-2 flex items-center justify-between">

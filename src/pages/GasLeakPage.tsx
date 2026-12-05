@@ -28,19 +28,27 @@ export const GasLeakPage: React.FC<GasLeakPageProps> = ({ onNavigate }) => {
   const gasFaqs = [
     {
       q: 'What should I do right now if I smell a strong gas odor in my house?',
-      a: '1) Do not turn light switches on or off, and do not use landline phones or lighters inside. 2) Evacuate all people and pets immediately. 3) Leave exterior doors open behind you if possible. 4) Call SDG&E from outside at 1-800-411-7343 or dial 911. 5) Call our network at (619) 910-9411 to arrange an emergency licensed gas repair specialist once the immediate hazard is stabilized.'
+      a: '1) Do not turn light switches on or off, and do not use phones or lighters inside. 2) Evacuate all people and pets immediately. 3) Leave exterior doors open behind you if safe. 4) Call SDG&E from outside at 1-800-411-7343 or dial 911. 5) Call our 24/7 dispatch line at (619) 910-9411 to match with an independent CSLB-licensed gas repair specialist once emergency responders stabilize the scene.'
     },
     {
       q: 'SDG&E shut off my gas meter and locked it with a red tag. How do I get it restored?',
-      a: 'When SDG&E identifies a leak, they shut off the main meter and place a red safety tag. By California law, the gas line must be inspected, pressure tested with a certified gauge, and repaired by a licensed plumbing/gas contractor. The city or SDG&E requires an air pressure test clearance before they will unlock the meter.'
+      a: 'When SDG&E detects a leak or code hazard, they shut off the main meter or individual appliance and attach a Red Tag warning. Because SDG&E does not repair customer-owned piping, California law requires a licensed C-36 plumbing or C-20 HVAC contractor to locate and fix the leak, pass a calibrated pressure test (plus any required City permit inspection), and document repairs before SDG&E returns to unlock and relight the meter.'
+    },
+    {
+      q: 'Can I remove an SDG&E Red Tag or turn the gas valve back on myself?',
+      a: 'No. Tampering with a locked SDG&E meter or removing a Red Tag is hazardous and prohibited. Only SDG&E personnel can unlock the meter after certified repairs and pressure-test verification are complete.'
     },
     {
       q: 'What causes gas line leaks in older San Diego properties?',
-      a: 'Many older homes across San Diego—from Mission Hills, Point Loma, and North Park to City Heights and Pacific Beach—feature vintage black iron pipe with threaded joints that deteriorate over decades from foundation settlement, coastal moisture, or seismic activity, causing dried joint dope and leaks at pipe elbows and appliance valves.'
+      a: 'Many older homes across San Diego—from Mission Hills, Point Loma, University Heights, and North Park to City Heights and Pacific Beach—contain vintage black iron pipe with threaded joints that loosen over decades from foundation settlement, coastal corrosion, or seismic tremor, alongside aging brass shutoffs and outdated appliance flex connectors.'
     },
     {
-      q: 'How do technicians locate invisible gas leaks?',
-      a: 'Technicians use calibrated combustible gas sniffers capable of detecting methane and propane in single parts-per-million (PPM), combined with ultrasonic acoustic detectors, non-corrosive bubbling solutions, and digital manometer pressure decay tests.'
+      q: 'Can technicians locate underground gas leaks to backyard BBQs, pool heaters, or ADUs?',
+      a: 'Yes. Matched specialists use calibrated soil-probe combustible gas sniffers and zone pressure isolation to pinpoint underground poly or coated-steel yard gas leaks beneath pavers, driveways, or landscaping without tearing up the entire yard.'
+    },
+    {
+      q: 'How do technicians locate invisible indoor gas leaks?',
+      a: 'Technicians use electronic combustible gas sniffers capable of detecting methane and propane in parts-per-million (PPM), non-corrosive leak-detection solutions on fittings, and digital manometer pressure decay tests to prove whether the entire house piping holds pressure safely.'
     }
   ];
 
@@ -218,7 +226,7 @@ export const GasLeakPage: React.FC<GasLeakPageProps> = ({ onNavigate }) => {
                 Gas line systems require licensed technical precision. The independent contractors in our San Diego network are certified to test and locate leaks across natural gas and propane infrastructure citywide.
               </p>
               <p className="text-xs text-slate-500 leading-relaxed mb-6 bg-amber-50/60 p-3.5 rounded-xl border border-amber-200/80">
-                <strong>Need non-gas leak locating?</strong> Check our{' '}
+                <strong>Need non-gas leak locating?</strong> Visit our{' '}
                 <a
                   href="/water-leak/"
                   onClick={(e) => {
@@ -227,20 +235,20 @@ export const GasLeakPage: React.FC<GasLeakPageProps> = ({ onNavigate }) => {
                   }}
                   className="text-blue-600 font-bold underline hover:text-blue-800"
                 >
-                  Underground Water &amp; Slab Leak Detection Services
+                  Water &amp; Slab Leak Detection Services
                 </a>{' '}
                 or read our{' '}
                 <a
-                  href="/blog/"
+                  href="/leak-detection-and-repair-guide/"
                   onClick={(e) => {
                     e.preventDefault();
-                    onNavigate('blog');
+                    onNavigate('leak-detection-and-repair-guide');
                   }}
                   className="text-cyan-700 font-bold underline hover:text-cyan-900"
                 >
-                  San Diego Diagnostic Field Guide
+                  San Diego Leak Detection &amp; Repair Guide
                 </a>{' '}
-                for technical inspection methods. For safety guidelines, view our{' '}
+                for pipe restoration options. Review our{' '}
                 <a
                   href="/disclaimer/"
                   onClick={(e) => {
@@ -249,7 +257,7 @@ export const GasLeakPage: React.FC<GasLeakPageProps> = ({ onNavigate }) => {
                   }}
                   className="text-slate-700 font-bold underline hover:text-slate-900"
                 >
-                  Life-Safety Emergency Disclaimer
+                  Contractor Network &amp; Safety Disclaimer
                 </a>.
               </p>
 
@@ -325,9 +333,47 @@ export const GasLeakPage: React.FC<GasLeakPageProps> = ({ onNavigate }) => {
                   <div className="w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center font-bold mb-3">
                     <ShieldCheck className="w-5 h-5" />
                   </div>
-                  <h3 className="font-bold text-base text-slate-900 mb-1">SDG&E Lock & Tag Clearances</h3>
+                  <h3 className="font-bold text-base text-slate-900 mb-1">SDG&amp;E Lock & Tag Clearances</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Conducting required municipal pressure test documentation so SDG&E will safely unlock the gas meter and restore service.
+                    Conducting required municipal pressure test documentation so SDG&amp;E will safely unlock the gas meter and restore service.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Step-by-Step SDG&E Red Tag Clearance Guide */}
+            <div className="bg-white border border-amber-200 rounded-2xl p-6 sm:p-8 shadow-xs space-y-5">
+              <div>
+                <h2 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+                  How SDG&amp;E Red Tag Clearance &amp; Meter Restoration Works in San Diego
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                  If SDG&amp;E locked your meter or shut off an appliance with a physical Red Tag, the utility does not perform repairs on private homeowner piping. Follow this 4-step compliance workflow across the City of San Diego:
+                </p>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200/80 space-y-1">
+                  <div className="font-bold text-slate-900 text-sm">1. Dispatch a CSLB C-36 Gas Plumber</div>
+                  <p className="text-slate-600 leading-relaxed">
+                    Match with a licensed contractor carrying calibrated electronic PPM sniffers and digital air-pressure test gauges.
+                  </p>
+                </div>
+                <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200/80 space-y-1">
+                  <div className="font-bold text-slate-900 text-sm">2. Pinpoint &amp; Repair Code Defects</div>
+                  <p className="text-slate-600 leading-relaxed">
+                    Replace leaking black-iron fittings, outdated flexible brass appliance connectors, or faulty seismic/shutoff valves to code.
+                  </p>
+                </div>
+                <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200/80 space-y-1">
+                  <div className="font-bold text-slate-900 text-sm">3. Pressure Holding Test &amp; Permit Sign-Off</div>
+                  <p className="text-slate-600 leading-relaxed">
+                    The piping system is pressurized and monitored for zero pressure drop; when required by the repair scope, a City inspection sign-off is obtained.
+                  </p>
+                </div>
+                <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200/80 space-y-1">
+                  <div className="font-bold text-slate-900 text-sm">4. Schedule SDG&amp;E Reconnection</div>
+                  <p className="text-slate-600 leading-relaxed">
+                    With documented proof of repair, contact SDG&amp;E to inspect the tag, unlock the gas meter safely, and relight standing pilots.
                   </p>
                 </div>
               </div>
@@ -412,7 +458,7 @@ export const GasLeakPage: React.FC<GasLeakPageProps> = ({ onNavigate }) => {
                   className="block w-full py-2.5 px-4 bg-white hover:bg-amber-50 text-amber-800 border border-amber-200 font-semibold text-center rounded-xl text-xs transition-colors"
                   id="gas-sidebar-contact"
                 >
-                  Non-Emergency Dispatch Inquiry &rarr;
+                  24/7 Dispatch Desk &amp; Coverage Info &rarr;
                 </a>
               </div>
 
@@ -437,15 +483,15 @@ export const GasLeakPage: React.FC<GasLeakPageProps> = ({ onNavigate }) => {
                   </li>
                   <li>
                     <a
-                      href="/blog/"
+                      href="/leak-detection-city-heights-san-diego/"
                       onClick={(e) => {
                         e.preventDefault();
-                        onNavigate('blog');
+                        onNavigate('leak-detection-city-heights-san-diego');
                       }}
                       className="text-blue-600 hover:underline flex items-center gap-1.5"
                     >
                       <ArrowRight className="w-3 h-3 text-cyan-500" />
-                      Gas &amp; Water Diagnostic Knowledgebase
+                      City Heights &amp; Mid-City Leak Guide
                     </a>
                   </li>
                   <li>

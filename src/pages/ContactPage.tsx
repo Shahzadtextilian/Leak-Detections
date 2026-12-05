@@ -9,7 +9,9 @@ import {
   AlertTriangle,
   Droplets,
   Flame,
-  Facebook
+  Facebook,
+  ArrowRight,
+  ClipboardCheck
 } from 'lucide-react';
 import { Page } from '../types';
 import { BUSINESS_INFO } from '../data/content';
@@ -245,17 +247,129 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                 </a>
                 <span className="text-slate-300">•</span>
                 <a
-                  href="/blog/"
+                  href="/underground-slab-leak-detection/"
                   onClick={(e) => {
                     e.preventDefault();
-                    onNavigate('blog');
+                    onNavigate('underground-slab-leak-detection');
+                  }}
+                  className="text-blue-700 hover:underline font-semibold"
+                >
+                  &rarr; Slab Leak Guide
+                </a>
+                <span className="text-slate-300">•</span>
+                <a
+                  href="/hidden-water-leak-signs-city-heights/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('hidden-water-leak-signs-city-heights');
                   }}
                   className="text-cyan-700 hover:underline font-semibold"
                 >
-                  &rarr; Field Guides
+                  &rarr; 10-Minute Meter Check
                 </a>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Pre-Call Leak Dispatch Checklist */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-10 space-y-6">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div className="max-w-2xl space-y-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-100/80 px-3 py-1 rounded-full border border-blue-200">
+                <ClipboardCheck className="w-3.5 h-3.5" /> Faster Phone Routing
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                Pre-Call Leak Dispatch Checklist
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Have these four details ready when calling <strong>{BUSINESS_INFO.phoneFormatted}</strong> so our San Diego coordinator can match your property with a contractor carrying the right acoustic, thermal, or gas testing equipment on the first trip.
+              </p>
+            </div>
+            <a
+              href={BUSINESS_INFO.telLink}
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-sm rounded-xl shadow-xs shrink-0 transition-colors"
+            >
+              <Phone className="w-4 h-4" />
+              <span>Call Dispatch Now</span>
+            </a>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-2 shadow-xs">
+              <div className="text-xs font-extrabold text-blue-700 uppercase tracking-wider">1. ZIP &amp; Home Type</div>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Share your San Diego neighborhood or ZIP code and whether your home sits on a concrete slab, raised crawlspace foundation, or multi-unit lot.
+              </p>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-2 shadow-xs">
+              <div className="text-xs font-extrabold text-blue-700 uppercase tracking-wider">2. Curb Meter Status</div>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                With all faucets off, note whether the curb water meter dial is still spinning. See our{' '}
+                <a
+                  href="/hidden-water-leak-signs-city-heights/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('hidden-water-leak-signs-city-heights');
+                  }}
+                  className="text-blue-700 font-semibold hover:underline"
+                >
+                  10-minute meter check guide
+                </a>.
+              </p>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-2 shadow-xs">
+              <div className="text-xs font-extrabold text-blue-700 uppercase tracking-wider">3. Suspected Leak Zone</div>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Mention warm floor tiles, ceiling dampness, wet yard grass, high water bills, or sulfur odors / SDG&amp;E Red Tag notices so the right specialist is assigned.
+              </p>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-2 shadow-xs">
+              <div className="text-xs font-extrabold text-blue-700 uppercase tracking-wider">4. Valve &amp; Utility Access</div>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Note if you have already closed the main water valve, whether your curb box or crawlspace is accessible, and whether utility shutoffs are active.
+              </p>
+            </div>
+          </div>
+
+          <div className="pt-2 flex flex-wrap items-center gap-4 text-xs text-slate-600">
+            <a
+              href="/water-leak/"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('water-leak');
+              }}
+              className="inline-flex items-center gap-1 font-bold text-blue-700 hover:underline"
+            >
+              <span>Explore Water &amp; Slab Leak Detection</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </a>
+            <a
+              href="/gas-leak/"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('gas-leak');
+              }}
+              className="inline-flex items-center gap-1 font-bold text-amber-700 hover:underline"
+            >
+              <span>Review Gas Leak &amp; SDG&amp;E Red-Tag Protocols</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </a>
+            <a
+              href="/disclaimer/"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('disclaimer');
+              }}
+              className="inline-flex items-center gap-1 font-semibold text-slate-700 hover:underline"
+            >
+              <span>Read Referral Network Disclaimer</span>
+            </a>
           </div>
         </div>
       </section>
